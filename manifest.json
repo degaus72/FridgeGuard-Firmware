@@ -1,6 +1,6 @@
 {
   "product": "FridgeGuard",
-  "version": "0.0.27-alpha-development",
-  "firmware": "https://github.com/degaus72/FridgeGuard-Firmware/releases/download/v0.0.27-alpha-development/FridgeGuard-0.0.27-alpha-development.bin",
-  "sha256": "eb3edc8504c8a24cc61187ed2185ada8d783c14bd8befe16957694bc85756a5d"
+  "version": "0.0.28-alpha-development",
+  "firmware": "https://github.com/degaus72/FridgeGuard-Firmware/releases/download/v0.0.28-alpha-development/FridgeGuard-0.0.28-alpha-development.bin",
+  "sha256": "ebb25c693eb2fa95d6048219988cfce309dabab2642599183677c1251f5333a0"
 }
